@@ -17,7 +17,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 
-$recipient = 'studio@arceling.com';
+$recipient = 'bubaihalder88@gmail.com';
 $fromAddress = 'no-reply@your-domain.com';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {

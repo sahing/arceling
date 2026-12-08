@@ -867,6 +867,10 @@
     display: none;
   }
 
+  .social-float {
+    display: none;
+  }
+
   .hero-slider-bar {
     margin-top: 20px;
     gap: 12px;

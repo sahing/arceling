@@ -989,6 +989,27 @@
   }
 
   /* ------------------------------------------------------------------
+     Floating social dock toggle
+     ------------------------------------------------------------------ */
+  function initSocialFloat() {
+    var dock = $("[data-social-float]");
+    var toggle = $("[data-social-toggle]", dock);
+    if (!dock || !toggle) return;
+
+    toggle.addEventListener("click", function () {
+      var open = dock.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!dock.contains(event.target) && dock.classList.contains("is-open")) {
+        dock.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------ */
   function init() {
@@ -1009,6 +1030,7 @@
     initParticles();
     initArchiveDrag();
     initCeilingGallery();
+    initSocialFloat();
 
     window.requestAnimationFrame(function () {
       document.body.classList.add("is-loaded");

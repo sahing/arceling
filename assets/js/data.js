@@ -11,16 +11,17 @@ window.ARCELING = {
     legalName: "Arceling Interiors",
     descriptor: "Interior Architecture & Design",
     tagline: "Spaces with a quiet echo.",
-    email: "studio@arceling.com",
-    phone: "+91\u00a000000\u00a000000",
-    phoneHref: "+910000000000",
-    whatsapp: "910000000000",
+    email: "bubaihalder88@gmail.com",
+    phone: "+91\u00a099030\u00a028180",
+    phoneHref: "+919903028180",
+    whatsapp: "919903028180",
     address: ["Kolkata, West Bengal", "India"],
-    hours: "Mon – Fri, 10:00 – 18:30 IST",
     socials: [
       { label: "Instagram", href: "https://www.instagram.com/" },
+      { label: "Facebook", href: "https://www.facebook.com/" },
       { label: "Pinterest", href: "https://www.pinterest.com/" },
-      { label: "LinkedIn", href: "https://www.linkedin.com/" }
+      { label: "LinkedIn", href: "https://www.linkedin.com/" },
+      { label: "YouTube", href: "https://www.youtube.com/" }
     ],
     // Connect this to Formspree, Basin, Netlify Forms, a cPanel PHP handler,
     // or any endpoint accepting a JSON POST. Leave empty for demo mode.

@@ -551,6 +551,7 @@ fieldset {
   align-items: center;
   gap: 7px;
   padding-block: 8px;
+  white-space: nowrap;
   color: #d8d5cd;
   font-family: var(--font-display);
   font-size: 10px;
